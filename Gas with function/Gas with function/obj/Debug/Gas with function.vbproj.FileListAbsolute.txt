@@ -1,0 +1,12 @@
+G:\Gas with function\Gas with function\bin\Debug\Gas with function.exe.config
+G:\Gas with function\Gas with function\bin\Debug\Gas with function.exe
+G:\Gas with function\Gas with function\bin\Debug\Gas with function.pdb
+G:\Gas with function\Gas with function\bin\Debug\Gas with function.xml
+G:\Gas with function\Gas with function\obj\Debug\Gas with function.vbprojAssemblyReference.cache
+G:\Gas with function\Gas with function\obj\Debug\Gas_with_function.Gas.resources
+G:\Gas with function\Gas with function\obj\Debug\Gas_with_function.Resources.resources
+G:\Gas with function\Gas with function\obj\Debug\Gas with function.vbproj.GenerateResource.cache
+G:\Gas with function\Gas with function\obj\Debug\Gas with function.vbproj.CoreCompileInputs.cache
+G:\Gas with function\Gas with function\obj\Debug\Gas with function.exe
+G:\Gas with function\Gas with function\obj\Debug\Gas with function.xml
+G:\Gas with function\Gas with function\obj\Debug\Gas with function.pdb
